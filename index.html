@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CloudPlus Console | Official macOS Application</title>
+  <meta name="description" content="CloudPlus Console is a free native Mac app for day-to-day AWS operations. Manage instances, monitoring, logs, a Session Manager terminal, and backups from one window.">
+  <meta name="author" content="Ashutosh Mishra">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#f3f1ec">
+  <link rel="icon" href="images/icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="images/icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CloudPlus Console | Official macOS Application">
+  <meta property="og:description" content="A free native Mac app for day-to-day AWS operations: instances, monitoring, logs, a Session Manager terminal, and backups in one window.">
+  <meta property="og:image" content="images/screenshots/cloudplus-01.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CloudPlus Console | Official macOS Application">
+  <meta name="twitter:description" content="A free native Mac app for day-to-day AWS operations. Download on the Mac App Store.">
+  <meta name="twitter:image" content="images/screenshots/cloudplus-01.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preload" as="image" href="images/screenshots/cloudplus-01.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "CloudPlus Console",
+    "operatingSystem": "macOS 12.0 or later",
+    "applicationCategory": "DeveloperApplication",
+    "softwareVersion": "1.0",
+    "fileSize": "153.8 MB",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "downloadUrl": "https://apps.apple.com/us/app/cloudplus-console/id6809267659?mt=12",
+    "installUrl": "https://apps.apple.com/us/app/cloudplus-console/id6809267659?mt=12",
+    "author": {
+      "@type": "Person",
+      "name": "Ashutosh Mishra",
+      "url": "https://apps.apple.com/us/developer/ashutosh-mishra/id6808889162?mt=12"
+    },
+    "image": "images/icon.png",
+    "screenshot": "images/screenshots/cloudplus-01.jpg",
+    "description": "Independent native Mac client for day-to-day Amazon Web Services operations."
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="nav-bar">
+      <a class="brand" href="#top">
+        <img src="images/icon.png" alt="" width="36" height="36">
+        <span>CloudPlus Console</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+      <div class="nav-panel" id="nav-panel">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#top">Home</a>
+          <a href="#features">Features</a>
+          <a href="#screenshots">Screenshots</a>
+          <a href="#about">About</a>
+        </nav>
+        <a class="btn btn-primary btn-nav" href="https://apps.apple.com/us/app/cloudplus-console/id6809267659?mt=12" target="_blank" rel="noopener noreferrer">Download</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Mac App Store · Developer Tools · Free</p>
+          <h1 id="hero-title">CloudPlus Console</h1>
+          <p class="lede">An independent desktop client for day-to-day Amazon Web Services operations. Sign in, choose a region, and work with instances, monitoring, logs, a terminal, and backups from one window.</p>
+          <div class="hero-actions">
+            <a class="store-button" href="https://apps.apple.com/us/app/cloudplus-console/id6809267659?mt=12" target="_blank" rel="noopener noreferrer">
+              <svg class="apple" viewBox="0 0 16 20" aria-hidden="true">
+                <path fill="currentColor" d="M13.05 10.47c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.71-3.19-1.73-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.63 1.11 8.8.73 1.06 1.61 2.25 2.76 2.21 1.11-.05 1.53-.71 2.87-.71 1.34 0 1.72.71 2.89.69 1.19-.02 1.95-1.08 2.68-2.15.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.34-3.53zM11.02 4.3c.61-.74 1.02-1.77.91-2.8-.88.04-1.94.58-2.57 1.32-.56.65-1.06 1.69-.93 2.69.98.08 1.98-.5 2.59-1.21z"/>
+              </svg>
+              <span class="store-label">
+                <span class="store-kicker">Download on the</span>
+                <span class="store-name">Mac App Store</span>
+              </span>
+            </a>
+            <a class="btn btn-secondary" href="#features">Explore Features</a>
+          </div>
+          <p class="fine">Native Mac app for macOS 12 or later. Not affiliated with Amazon Web Services.</p>
+        </div>
+        <figure class="hero-visual">
+          <img src="images/screenshots/cloudplus-01.jpg" width="1440" height="900" alt="CloudPlus Console dashboard showing instance, running, alarm, and backup summaries for the selected workspace." fetchpriority="high">
+          <figcaption>Dashboard, from the official Mac App Store screenshots.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div>
+          <p class="eyebrow">01 — About</p>
+          <h2 id="about-title">A native Mac client for everyday cloud work</h2>
+          <div class="prose">
+            <p>CloudPlus Console is a native macOS application for people who work with Amazon Web Services as part of the day. It is a desktop client. It is not a website wrapper, and it is not a remote desktop of another product.</p>
+            <p>Sign in, choose a region, and stay in one window. From there you can browse and control compute instances, view metrics, alarms, and log streams, open a terminal through Session Manager, start and track backup jobs, and review recent activity in a local audit log.</p>
+            <p>Sign in with an Access Key ID and Secret Access Key. The app stores those keys in the macOS keychain. Credentials stay in the local app process and are not uploaded to a CloudPlus server. When an administrator provides an organization identity portal, that sign-in path is available on the same screen.</p>
+            <p>The app is free, listed in Developer Tools, and offered in English and 51 other languages. Its Mac App Store privacy label states that the developer does not collect any data from this app.</p>
+          </div>
+        </div>
+        <aside class="glance" aria-label="At a glance">
+          <h3>At a glance</h3>
+          <dl>
+            <div>
+              <dt>Platform</dt>
+              <dd>Mac only</dd>
+            </div>
+            <div>
+              <dt>Requires</dt>
+              <dd>macOS 12.0 or later</dd>
+            </div>
+            <div>
+              <dt>Price</dt>
+              <dd>Free</dd>
+            </div>
+            <div>
+              <dt>Version</dt>
+              <dd>1.0</dd>
+            </div>
+            <div>
+              <dt>Size</dt>
+              <dd>153.8 MB</dd>
+            </div>
+            <div>
+              <dt>Category</dt>
+              <dd>Developer Tools</dd>
+            </div>
+            <div>
+              <dt>Privacy</dt>
+              <dd>No data collected</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-elevated" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">02 — Features</p>
+          <h2 id="features-title">The work, in one window</h2>
+          <p class="lede">Capabilities described on the Mac App Store listing for CloudPlus Console.</p>
+        </header>
+        <div class="feature-grid">
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="8" cy="12" r="3.25"/>
+              <path d="M11.1 12H20"/>
+              <path d="M17 12v2.25"/>
+              <path d="M20 12v1.5"/>
+            </svg>
+            <h3>Access key sign-in</h3>
+            <p>Enter an Access Key ID and Secret Access Key, choose a region, and sign in. Keys are stored in the system keychain.</p>
+          </article>
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3.5" y="4" width="17" height="16" rx="2"/>
+              <circle cx="12" cy="10" r="2"/>
+              <path d="M8.4 16.4c.55-1.45 1.85-2.2 3.6-2.2s3.05.75 3.6 2.2"/>
+            </svg>
+            <h3>Organization sign-in</h3>
+            <p>An organization identity portal is supported when an administrator provides one. The sign-in screen includes this path beside access keys.</p>
+          </article>
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3.5" y="4" width="17" height="6" rx="1.5"/>
+              <rect x="3.5" y="14" width="17" height="6" rx="1.5"/>
+              <path d="M7 7h.01M7 17h.01"/>
+            </svg>
+            <h3>Compute instances</h3>
+            <p>Browse instances in the selected region and start, stop, or reboot them. Actions are gated by permission checks.</p>
+          </article>
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3.5 15.5 8 11l3.2 3.2L20.5 6"/>
+              <path d="M14.5 6H20.5V12"/>
+            </svg>
+            <h3>Metrics and alarms</h3>
+            <p>View metrics and alarms for the current region, including the summaries on the dashboard.</p>
+          </article>
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 3.75h7.2L18.5 8v12.25H7z"/>
+              <path d="M14 3.75V8h4.5"/>
+              <path d="M9.5 12.25h5M9.5 15.75h5"/>
+            </svg>
+            <h3>Log streams</h3>
+            <p>Open log streams and review events from the Logs view, without leaving the app.</p>
+          </article>
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3.5" y="4.5" width="17" height="15" rx="2"/>
+              <path d="M7 9.5 10 12l-3 2.5"/>
+              <path d="M11.5 14.5H16"/>
+            </svg>
+            <h3>Session Manager terminal</h3>
+            <p>Open a terminal to an instance through Session Manager. No extra plugin is required.</p>
+          </article>
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 8h16v3H4z"/>
+              <path d="M6 11v8h12v-8"/>
+              <path d="M10 15h4"/>
+            </svg>
+            <h3>Backup jobs</h3>
+            <p>Start backup jobs and track them from the app, alongside the backup status on the dashboard.</p>
+          </article>
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="8"/>
+              <path d="M12 8v4.5l2.75 1.75"/>
+            </svg>
+            <h3>Local audit log</h3>
+            <p>See recent activity in a local audit log and look up events from the session.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots" aria-labelledby="screenshots-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">03 — Screenshots</p>
+          <h2 id="screenshots-title">The interface</h2>
+          <p class="lede">Official Mac App Store screenshots of CloudPlus Console 1.0. Select an image to view it larger.</p>
+        </header>
+        <div class="shot-grid">
+          <figure class="shot">
+            <button type="button" class="shot-open" aria-label="View larger screenshot: Access key sign-in">
+              <img src="images/screenshots/cloudplus-09.jpg" width="1440" height="900" alt="Sign-in screen with access key, secret key, and default region fields." loading="lazy">
+            </button>
+            <figcaption>
+              <strong>Access keys</strong>
+              <span>Sign in with a key ID, secret, and region. Keys stay in the macOS keychain.</span>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot-open" aria-label="View larger screenshot: Organization sign-in">
+              <img src="images/screenshots/cloudplus-10.jpg" width="1440" height="900" alt="Sign-in screen for an organization identity portal, with a start URL and region." loading="lazy">
+            </button>
+            <figcaption>
+              <strong>Organization portal</strong>
+              <span>The same screen offers organization sign-in when an administrator provides a portal.</span>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot-open" aria-label="View larger screenshot: Dashboard">
+              <img src="images/screenshots/cloudplus-01.jpg" width="1440" height="900" alt="Dashboard with instance, running, alarm, and backup job summaries." loading="lazy">
+            </button>
+            <figcaption>
+              <strong>Dashboard</strong>
+              <span>A summary of instances, alarms, backups, and recent actions for the selected workspace.</span>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot-open" aria-label="View larger screenshot: Region menu">
+              <img src="images/screenshots/cloudplus-08.jpg" width="1440" height="900" alt="Dashboard with the region menu open." loading="lazy">
+            </button>
+            <figcaption>
+              <strong>Region</strong>
+              <span>Choose the region you want to work in from the menu in the window.</span>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot-open" aria-label="View larger screenshot: Instances">
+              <img src="images/screenshots/cloudplus-02.jpg" width="1440" height="900" alt="Instances screen listing a compute instance with start, stop, and reboot controls." loading="lazy">
+            </button>
+            <figcaption>
+              <strong>Instances</strong>
+              <span>Browse compute instances and start, stop, or reboot them with permission checks.</span>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot-open" aria-label="View larger screenshot: Monitoring">
+              <img src="images/screenshots/cloudplus-03.jpg" width="1440" height="900" alt="Monitoring screen with metric charts for the current region." loading="lazy">
+            </button>
+            <figcaption>
+              <strong>Monitoring</strong>
+              <span>Metrics for instances in the current region.</span>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot-open" aria-label="View larger screenshot: Logs">
+              <img src="images/screenshots/cloudplus-04.jpg" width="1440" height="900" alt="Logs screen with a query field and an events list." loading="lazy">
+            </button>
+            <figcaption>
+              <strong>Logs</strong>
+              <span>Log streams and queries in the Logs view.</span>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot-open" aria-label="View larger screenshot: Terminal">
+              <img src="images/screenshots/cloudplus-05.jpg" width="1440" height="900" alt="Terminal screen connected to an instance through Session Manager." loading="lazy">
+            </button>
+            <figcaption>
+              <strong>Terminal</strong>
+              <span>A shell on an instance through Session Manager, with no extra plugin.</span>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot-open" aria-label="View larger screenshot: Audit">
+              <img src="images/screenshots/cloudplus-06.jpg" width="1440" height="900" alt="Audit screen showing local action history and event lookup." loading="lazy">
+            </button>
+            <figcaption>
+              <strong>Audit</strong>
+              <span>Recent activity from the local audit log, and event lookup.</span>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot-open" aria-label="View larger screenshot: Settings">
+              <img src="images/screenshots/cloudplus-07.jpg" width="1440" height="900" alt="Settings screen for the active session, workspace, and sign-out." loading="lazy">
+            </button>
+            <figcaption>
+              <strong>Settings</strong>
+              <span>The active session and workspace, including sign-out.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-elevated" id="requirements" aria-labelledby="requirements-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">04 — Requirements</p>
+          <h2 id="requirements-title">System requirements</h2>
+          <p class="lede">Taken from the Mac App Store listing for version 1.0. Nothing below is estimated.</p>
+        </header>
+        <dl class="spec">
+          <div>
+            <dt>Operating system</dt>
+            <dd>macOS 12.0 or later</dd>
+          </div>
+          <div>
+            <dt>Device</dt>
+            <dd>Mac. The listing is Mac only.</dd>
+          </div>
+          <div>
+            <dt>Compatibility</dt>
+            <dd>Requires macOS 12.0 or later</dd>
+          </div>
+          <div>
+            <dt>Price</dt>
+            <dd>Free. No in-app purchases are listed.</dd>
+          </div>
+          <div>
+            <dt>Download size</dt>
+            <dd>153.8 MB</dd>
+          </div>
+          <div>
+            <dt>Current version</dt>
+            <dd>1.0, released September 15, 2026</dd>
+          </div>
+          <div>
+            <dt>Category</dt>
+            <dd>Developer Tools</dd>
+          </div>
+          <div>
+            <dt>Age rating</dt>
+            <dd>4+</dd>
+          </div>
+          <div>
+            <dt>Bundle ID</dt>
+            <dd>com.cloud.plus.app</dd>
+          </div>
+          <div>
+            <dt>Seller</dt>
+            <dd>Ashutosh Mishra</dd>
+          </div>
+          <div class="spec-wide">
+            <dt>Languages</dt>
+            <dd>
+              <details>
+                <summary>English and 51 other languages</summary>
+                <p>English, Afrikaans, Amharic, Arabic, Bengali, Bulgarian, Catalan, Croatian, Czech, Danish, Dutch, Estonian, Filipino, Finnish, French, German, Greek, Gujarati, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Kannada, Korean, Latvian, Lithuanian, Malay, Malayalam, Marathi, Norwegian Bokmål, Persian, Polish, Portuguese, Romanian, Russian, Serbian, Simplified Chinese, Slovak, Slovenian, Spanish, Swahili, Swedish, Tamil, Telugu, Thai, Traditional Chinese, Turkish, Ukrainian, Urdu, and Vietnamese.</p>
+              </details>
+            </dd>
+          </div>
+        </dl>
+        <aside class="confirm">
+          <p class="confirm-label">Needs confirmation</p>
+          <p>The Mac App Store listing does not publish processor, memory, or Intel versus Apple silicon requirements. It states only that the app requires a Mac with macOS 12.0 or later. Add any further requirements here after the developer confirms them.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="download" id="download" aria-labelledby="download-title">
+      <div class="wrap download-inner">
+        <p class="eyebrow eyebrow-light">05 — Download</p>
+        <h2 id="download-title">Get CloudPlus Console</h2>
+        <p class="lede">A free native Mac app for day-to-day cloud operations. The button opens the official Mac App Store listing.</p>
+        <a class="store-button store-button-light" href="https://apps.apple.com/us/app/cloudplus-console/id6809267659?mt=12" target="_blank" rel="noopener noreferrer">
+          <svg class="apple" viewBox="0 0 16 20" aria-hidden="true">
+            <path fill="currentColor" d="M13.05 10.47c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.71-3.19-1.73-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.63 1.11 8.8.73 1.06 1.61 2.25 2.76 2.21 1.11-.05 1.53-.71 2.87-.71 1.34 0 1.72.71 2.89.69 1.19-.02 1.95-1.08 2.68-2.15.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.34-3.53zM11.02 4.3c.61-.74 1.02-1.77.91-2.8-.88.04-1.94.58-2.57 1.32-.56.65-1.06 1.69-.93 2.69.98.08 1.98-.5 2.59-1.21z"/>
+          </svg>
+          <span class="store-label">
+            <span class="store-kicker">Download on the</span>
+            <span class="store-name">Mac App Store</span>
+          </span>
+        </a>
+        <p class="fine fine-light">Version 1.0 · macOS 12.0 or later · 153.8 MB · Free</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <img src="images/icon.png" alt="" width="36" height="36">
+          <span>CloudPlus Console</span>
+        </a>
+        <p>A native Mac client for day-to-day Amazon Web Services operations. Instances, monitoring, logs, a terminal, and backups in one window.</p>
+      </div>
+      <nav aria-label="Footer">
+        <p class="footer-label">On this page</p>
+        <a href="#top">Home</a>
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#about">About</a>
+        <a href="#requirements">Requirements</a>
+        <a href="#download">Download</a>
+      </nav>
+      <div class="footer-listing">
+        <p class="footer-label">Listing</p>
+        <a href="https://apps.apple.com/us/app/cloudplus-console/id6809267659?mt=12" target="_blank" rel="noopener noreferrer">Mac App Store</a>
+        <a href="https://apps.apple.com/us/developer/ashutosh-mishra/id6808889162?mt=12" target="_blank" rel="noopener noreferrer">Developer, Ashutosh Mishra</a>
+        <a href="https://www.ottox.in/" target="_blank" rel="noopener noreferrer">Seller website, ottox.in</a>
+        <p class="privacy-note">The Mac App Store privacy label states that this app does not collect data. A separate privacy policy URL is not published on the listing, so none is linked here.</p>
+      </div>
+    </div>
+    <div class="wrap footer-legal">
+      <p>Amazon Web Services, AWS, and the AWS logo are trademarks of Amazon.com, Inc. or its affiliates. CloudPlus Console is an independent third-party desktop client and is not affiliated with, endorsed by, or sponsored by Amazon Web Services. Amazon is not responsible for this app.</p>
+      <p class="copyright">© 2026 Ashutosh Mishra</p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-frame">
+      <img id="lightbox-img" alt="">
+      <p id="lightbox-caption"></p>
+      <div class="lightbox-controls">
+        <button type="button" data-dir="-1">Previous</button>
+        <button type="button" data-close>Close</button>
+        <button type="button" data-dir="1">Next</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
