@@ -19,6 +19,7 @@
     toggle.setAttribute("aria-expanded", open ? "true" : "false");
     toggle.querySelector(".nav-toggle-label").textContent = open ? "Close" : "Menu";
     panel.classList.toggle("is-open", open);
+    document.body.classList.toggle("nav-open", open);
   }
 
   if (toggle && panel) {
